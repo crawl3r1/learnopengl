@@ -1,3 +1,4 @@
+#include <algorithm>
 #include <iomanip>
 
 #include "GL/glew.h"
@@ -27,8 +28,6 @@ float fov   =  45.0f;
 
 float deltaTime = 0.0f;	// time between current frame and last frame
 float lastFrame = 0.0f;
-
-
 
 int main()
 {
@@ -169,7 +168,7 @@ int main()
     }
     else
     {
-        std::cout << "Failed to load texture" << std::endl;
+        std::cout << "Failed to load texture" << '\n';
     }
     stbi_image_free(data);
     // texture 2
@@ -192,7 +191,7 @@ int main()
     }
     else
     {
-        std::cout << "Failed to load texture" << std::endl;
+        std::cout << "Failed to load texture" << '\n';
     }
     stbi_image_free(data);
     ourShader.use();
@@ -284,10 +283,8 @@ void mouse_callback(GLFWwindow* window, double xposIn, double yposIn)
     pitch += yoffset;
 
     // make sure that when pitch is out of bounds, screen doesn't get flipped
-    if (pitch > 89.0f)
-        pitch = 89.0f;
-    if (pitch < -89.0f)
-        pitch = -89.0f;
+    pitch = std::min(pitch, 89.0f);
+    pitch = std::max(pitch, -89.0f);
 
     glm::vec3 front;
     front.x = cos(glm::radians(yaw)) * cos(glm::radians(pitch));
@@ -321,8 +318,6 @@ void processInput(GLFWwindow* window)
 void scroll_callback(GLFWwindow* window, double xoffset, double yoffset)
 {
     fov -= (float)yoffset;
-    if (fov < 1.0f)
-        fov = 1.0f;
-    if (fov > 45.0f)
-        fov = 45.0f;
+    fov = std::max(fov, 1.0f);
+    fov = std::min(fov, 45.0f);
 }
