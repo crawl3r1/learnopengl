@@ -263,6 +263,10 @@
     <Folder Include="src\tests\" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="res\shaders\colorsfs.glsl" />
+    <Content Include="res\shaders\colorsvs.glsl" />
+    <Content Include="res\shaders\lightcubefs.glsl" />
+    <Content Include="res\shaders\lightcubevs.glsl" />
     <Content Include="res\shaders\texturevs.glsl" />
     <Content Include="res\textures\catlock.jpg" />
     <Content Include="res\textures\nedovolnoeballogarda.jpg" />
@@ -271,8 +275,10 @@
     <Content Include="src\vendor\glm\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\Camera.h" />
     <ClInclude Include="src\practice.h" />
     <ClInclude Include="src\Shader.h" />
+    <ClInclude Include="src\Texture.h" />
     <ClInclude Include="src\vendor\glm\common.hpp" />
     <ClInclude Include="src\vendor\glm\detail\func_common.hpp" />
     <ClInclude Include="src\vendor\glm\detail\func_common.inl" />

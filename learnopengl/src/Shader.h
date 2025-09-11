@@ -38,7 +38,7 @@ public:
     void setMat4(const std::string& name, const glm::mat4& mat) const;
 
 private:
-    void checkCompileErrors(unsigned int shader, std::string type)
+    void checkCompileErrors(unsigned int shader, std::string type)  
     {
         int success;
         char infoLog[1024];
