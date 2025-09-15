@@ -9,7 +9,8 @@ public:
     unsigned char* data;
     unsigned int texture;
 
-    Texture(const char* filepath, auto type)
+    template <typename T>
+    Texture(const char* filepath, T type)
     {
         glGenTextures(1, &texture);
         glBindTexture(GL_TEXTURE_2D, texture);
@@ -20,7 +21,7 @@ public:
         int width, height, nr_channels;
         data = stbi_load(filepath, &width, &height, &nr_channels, 0);
 
-        // type can be RGBA8 or RGB, so it has transparency or it has not.
+        // type can be RGBA8 or RGB
         if (data)
         {
             glTexImage2D(GL_TEXTURE_2D, 0, type, width, height, 0, type, GL_UNSIGNED_BYTE, data);
