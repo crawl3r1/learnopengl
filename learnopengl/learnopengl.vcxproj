@@ -268,7 +268,6 @@
     <Content Include="res\shaders\lighting.vert" />
     <Content Include="res\shaders\lightcubefs.glsl" />
     <Content Include="res\shaders\lightcubevs.glsl" />
-    <Content Include="res\shaders\texturevs.glsl" />
     <Content Include="res\textures\catlock.jpg" />
     <Content Include="res\textures\nedovolnoeballogarda.jpg" />
     <Content Include="res\textures\steamava.png" />
@@ -545,9 +544,6 @@
     <ClInclude Include="src\vendor\imgui\imstb_textedit.h" />
     <ClInclude Include="src\vendor\imgui\imstb_truetype.h" />
     <ClInclude Include="src\vendor\stb_image\stb_image.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <Compile Include="res\shaders\texturefs.glsl" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
