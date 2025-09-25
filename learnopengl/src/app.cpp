@@ -163,6 +163,7 @@ int main(void)
     // Texture classTexture1("res/textures/nedovolnoeballogarda.jpg", GL_RGB);
     // Texture classTexture2("res/textures/steamava.png", GL_RGB);
 
+    // we dont use it
     // ourShader.use();
     // ourShader.setInt("texture1", 0);
     // ourShader.setInt("texture2", 1);
