@@ -4,7 +4,6 @@
 #include <GL/glew.h>
 #include <glm/glm.hpp>
 #include <Shader.h>
-
 #include <string>
 #include <vector>
 
@@ -143,4 +142,3 @@ private:
     }
 };
 #endif
-
