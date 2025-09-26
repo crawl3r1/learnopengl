@@ -188,6 +188,16 @@
     <Content Include="res\shaders\lighting.vert" />
     <Content Include="res\shaders\lightcubefs.glsl" />
     <Content Include="res\shaders\lightcubevs.glsl" />
+    <Content Include="res\shaders\model_loading.frag" />
+    <Content Include="res\shaders\model_loading.vert" />
+    <Content Include="res\textures\backpack\ao.jpg" />
+    <Content Include="res\textures\backpack\backpack.mtl" />
+    <Content Include="res\textures\backpack\backpack.obj" />
+    <Content Include="res\textures\backpack\diffuse.jpg" />
+    <Content Include="res\textures\backpack\normal.png" />
+    <Content Include="res\textures\backpack\roughness.jpg" />
+    <Content Include="res\textures\backpack\source_attribution.txt" />
+    <Content Include="res\textures\backpack\specular.jpg" />
     <Content Include="res\textures\catlock.jpg" />
     <Content Include="res\textures\nedovolnoeballogarda.jpg" />
     <Content Include="res\textures\steamava.png" />
@@ -197,6 +207,7 @@
   <ItemGroup>
     <ClInclude Include="src\Camera.h" />
     <ClInclude Include="src\Mesh.h" />
+    <ClInclude Include="src\Model.h" />
     <ClInclude Include="src\Shader.h" />
     <ClInclude Include="src\Texture.h" />
     <ClInclude Include="src\vendor\glm\common.hpp" />
