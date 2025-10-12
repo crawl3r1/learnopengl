@@ -10,7 +10,7 @@
 using std::string;
 using std::vector;
 
-#define MAX_BONE_INFLUENCE 4
+constexpr int MAX_BONE_INFLUENCE = 4;
 
 struct Vertex
 {
@@ -84,7 +84,7 @@ public:
             glUniform1i(glGetUniformLocation(shader.ID, (name + number).c_str()), i);
             // and finally bind the texture
             glBindTexture(GL_TEXTURE_2D, textures[i].id);
-        }
+        }   
 
         // draw mesh
         glBindVertexArray(VAO);
