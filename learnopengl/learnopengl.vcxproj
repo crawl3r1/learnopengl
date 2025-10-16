@@ -188,12 +188,18 @@
     <Content Include="res\images\container_specular.png" />
     <Content Include="res\shaders\cubemap.frag" />
     <Content Include="res\shaders\cubemap.vert" />
+    <Content Include="res\shaders\debugQuad.frag" />
+    <Content Include="res\shaders\debugQuad.vert" />
     <Content Include="res\shaders\lighting.frag" />
     <Content Include="res\shaders\lighting.vert" />
     <Content Include="res\shaders\lightcubefs.glsl" />
     <Content Include="res\shaders\lightcubevs.glsl" />
     <Content Include="res\shaders\model_loading.frag" />
     <Content Include="res\shaders\model_loading.vert" />
+    <Content Include="res\shaders\shadowMapping.frag" />
+    <Content Include="res\shaders\shadowMapping.vert" />
+    <Content Include="res\shaders\shadowMappingDepth.frag" />
+    <Content Include="res\shaders\shadowMappingDepth.vert" />
     <Content Include="res\shaders\skybox.frag" />
     <Content Include="res\shaders\skybox.vert" />
     <Content Include="res\shaders\triangle.geom" />
@@ -214,6 +220,7 @@
     <Content Include="res\textures\skybox\right.jpg" />
     <Content Include="res\textures\skybox\top.jpg" />
     <Content Include="res\textures\steamava.png" />
+    <Content Include="res\textures\wood.png" />
     <Content Include="src\docs.md" />
     <Content Include="src\vendor\glm\CMakeLists.txt" />
   </ItemGroup>
